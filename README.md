@@ -14,3 +14,27 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm Aashita Pamnani 👋
+
+## 🚀 About Me
+- 🎓 I’m a student  
+- 💻 I enjoy coding and building projects  
+- 🌱 I’m currently learning Machine Learning and building projects in it
+
+## 🛠️ Tech Stack
+- Languages: Python, JavaScript, C++  
+- Tools: Git, VS Code  
+
+<!--
+## 📌 Projects
+- 🔹 Project 1 – short description  
+- 🔹 Project 2 – short description
+--> 
+
+## 📫 Contact Me
+- Email: aashitapamnani@gmail.com 
+- LinkedIn: https://www.linkedin.com/in/aashita-pamnani-023885246/
+
+---
+
+⭐️ Thanks for visiting my profile!
